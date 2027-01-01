@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" role="img" aria-label="Illustrated mountain watchtower representing SentinelX">
+  
+  <defs>
+    <filter id="brush" x="-5%" y="-5%" width="110%" height="110%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves="3" result="noise"/>
+      <feDisplacementMap in="SourceGraphic" in2="noise" scale="3" xChannelSelector="R" yChannelSelector="G"/>
+    </filter>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#6ba6df"/>
+      <stop offset="60%" stop-color="#a8cce9"/>
+      <stop offset="100%" stop-color="#e9e2d1"/>
+    </linearGradient>
+    <linearGradient id="warmSky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#7faed9"/>
+      <stop offset="55%" stop-color="#c9dceb"/>
+      <stop offset="100%" stop-color="#f2e8d6"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="640" height="400" fill="url(#sky)"/>
+  <!-- Drifting painted clouds -->
+  <path d="M90 88 C115 62, 165 62, 190 86 C210 74, 244 82, 248 102 C220 112, 108 112, 90 88 Z" fill="#f7f4ec" opacity="0.72" filter="url(#brush)"/>
+  <path d="M405 112 C432 88, 480 90, 504 114 C522 104, 550 112, 552 128 C515 136, 422 135, 405 112 Z" fill="#f7f4ec" opacity="0.58" filter="url(#brush)"/>
+  <!-- Distant peaks -->
+  <path d="M0 245 L110 175 L235 235 L360 155 L495 225 L640 165 L640 400 L0 400 Z" fill="#618c92" opacity="0.75" filter="url(#brush)"/>
+  <!-- Snow ridge -->
+  <path d="M360 155 L322 192 L352 184 L374 198 L404 178 Z" fill="#eef2f4" opacity="0.88"/>
+  <!-- Mid mountain -->
+  <path d="M0 285 Q140 225 270 278 T540 248 L640 265 L640 400 L0 400 Z" fill="#4d85b0" opacity="0.9" filter="url(#brush)"/>
+  <!-- Forested foothills -->
+  <path d="M0 328 Q160 282 325 322 T640 296 L640 400 L0 400 Z" fill="#4e5f34" filter="url(#brush)"/>
+  <path d="M0 356 Q210 322 415 358 T640 336 L640 400 L0 400 Z" fill="#2e3b23"/>
+  <!-- Painted wooden watchtower (Sentinel motif) -->
+  <g transform="translate(278,195)" filter="url(#brush)">
+    <path d="M22 142 L34 62 L58 62 L70 142 Z" fill="#634130"/>
+    <path d="M24 118 L68 118 M28 92 L64 92" stroke="#372721" stroke-width="3"/>
+    <rect x="26" y="42" width="40" height="24" rx="2" fill="#8c5a3f"/>
+    <rect x="36" y="49" width="20" height="10" fill="#ca8059"/>
+    <path d="M14 44 L46 20 L78 44 Z" fill="#372721"/>
+    <!-- Subtle warm lantern glow -->
+    <circle cx="46" cy="54" r="14" fill="#f5d89a" opacity="0.28"/>
+  </g>
+</svg>

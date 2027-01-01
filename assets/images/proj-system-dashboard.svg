@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" role="img" aria-label="Illustrated alpine elevation bars representing System Usage Dashboard">
+  
+  <defs>
+    <filter id="brush" x="-5%" y="-5%" width="110%" height="110%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves="3" result="noise"/>
+      <feDisplacementMap in="SourceGraphic" in2="noise" scale="3" xChannelSelector="R" yChannelSelector="G"/>
+    </filter>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#6ba6df"/>
+      <stop offset="60%" stop-color="#a8cce9"/>
+      <stop offset="100%" stop-color="#e9e2d1"/>
+    </linearGradient>
+    <linearGradient id="warmSky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#7faed9"/>
+      <stop offset="55%" stop-color="#c9dceb"/>
+      <stop offset="100%" stop-color="#f2e8d6"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="640" height="400" fill="url(#warmSky)"/>
+  <!-- Horizon line -->
+  <path d="M0 288 Q160 228 320 270 T640 232 L640 400 L0 400 Z" fill="#618c92" opacity="0.62" filter="url(#brush)"/>
+  <path d="M0 326 Q190 292 410 322 T640 304 L640 400 L0 400 Z" fill="#344028" filter="url(#brush)"/>
+  <!-- Painted elevation gauge & pulse line (CPU/RAM/Disk metaphor in journal aesthetic) -->
+  <g transform="translate(150,112)" filter="url(#brush)">
+    <rect x="0" y="0" width="340" height="196" rx="10" fill="#faf7f0" stroke="#634130" stroke-width="4" opacity="0.95"/>
+    <line x1="28" y1="158" x2="312" y2="158" stroke="#d8ccb5" stroke-width="2"/>
+    <rect x="52" y="92" width="44" height="66" rx="3" fill="#4d85b0"/>
+    <rect x="118" y="62" width="44" height="96" rx="3" fill="#676e3c"/>
+    <rect x="184" y="108" width="44" height="50" rx="3" fill="#ca8059"/>
+    <rect x="250" y="76" width="44" height="82" rx="3" fill="#618c92"/>
+    <path d="M40 52 L112 36 L176 58 L244 28 L302 44" fill="none" stroke="#634130" stroke-width="3.5" stroke-linecap="round"/>
+    <circle cx="112" cy="36" r="5" fill="#ca8059"/>
+    <circle cx="244" cy="28" r="5" fill="#ca8059"/>
+  </g>
+</svg>
