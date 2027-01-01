@@ -1,1 +1,0 @@
-# Sangram Ganguly — Portfolio Website
